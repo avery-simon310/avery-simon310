@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey! 👋
 
-<!--
-**avery-simon310/avery-simon310** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **avery-simon310**, a bug producer.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🧠 Lifelong learner
+- 🐛 Bug hunter by night
+- 🔭 Currently working on personal side projects
+
+## Tech
+
+`Swift` `Zig` `Remix` `SolidJS` `Clojure`
+
+---
+
+_Prs > issues._
